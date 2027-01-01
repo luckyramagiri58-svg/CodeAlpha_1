@@ -1,4 +1,4 @@
-# CodeAlpha Internship Project – Personal Portfolio
+# CodeAlpha Internship Project – Personal  Portfolio
 
 ## About the Project
 This project is developed as part of my CodeAlpha Internship. It represents my personal portfolio and showcases my technical skills and project work.
